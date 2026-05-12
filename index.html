@@ -1,0 +1,466 @@
+# Modern Portfolio Website (HTML + Tailwind)
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #050505;
+      color: white;
+      font-family: Arial, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .glass {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .gradient-text {
+      background: linear-gradient(to right, #ffffff, #888888);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 left-0 w-full z-50 glass">
+    <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+      <h1 class="text-2xl font-bold tracking-widest">
+        ROJXSHH
+      </h1>
+
+      <ul class="flex gap-8 text-sm uppercase tracking-[3px]">
+        <li><a href="#home" class="hover:text-gray-300 transition">Home</a></li>
+        <li><a href="#visuals" class="hover:text-gray-300 transition">Visuals</a></li>
+        <li><a href="#tools" class="hover:text-gray-300 transition">Tools</a></li>
+        <li><a href="#contact" class="hover:text-gray-300 transition">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+
+  <!-- HERO SECTION -->
+  <section id="home" class="min-h-screen flex items-center justify-center px-6">
+
+    <div class="text-center max-w-5xl">
+
+      <p class="uppercase tracking-[8px] text-gray-400 mb-6">
+        Creative Designer & Editor
+      </p>
+
+      <h1 class="text-6xl md:text-8xl font-black leading-tight gradient-text">
+        Creating Bold <br />
+        Visual Experiences
+      </h1>
+
+      <p class="text-gray-400 mt-8 text-lg max-w-2xl mx-auto leading-relaxed">
+        I design eye-catching thumbnails, fashion creatives, cinematic posters,
+        and modern visuals that grab attention instantly.
+      </p>
+
+      <a href="#visuals">
+        <button class="mt-10 px-10 py-4 bg-white text-black rounded-full font-semibold hover:scale-105 transition duration-300">
+          Explore Projects
+        </button>
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- VISUALS -->
+  <section id="visuals" class="py-28 px-6">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="flex justify-between items-center mb-16 flex-wrap gap-4">
+        <h2 class="text-5xl font-bold">
+          Featured Visuals
+        </h2>
+
+        <p class="text-gray-400">
+          Add your projects here
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- PROJECT 1 -->
+        <div class="glass rounded-3xl overflow-hidden hover:-translate-y-2 transition duration-300">
+
+          <img
+            src="dot2.jpg"
+            class="w-full h-72 object-cover"
+          />
+
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold">
+              POSTER
+            </h3>
+
+            <p class="text-gray-400 mt-3 leading-relaxed">
+              CR7 POSTER
+            </p>
+          </div>
+
+        </div>
+
+
+        <!-- PROJECT 2 -->
+        <div class="glass rounded-3xl overflow-hidden hover:-translate-y-2 transition duration-300">
+
+          <img
+            src="dot1.jpg"
+            class="w-full h-72 object-cover"
+          />
+
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold">
+              Fashion Brand Posters
+            </h3>
+
+            <p class="text-gray-400 mt-3 leading-relaxed">
+              Premium clothing brand visuals with cinematic product presentation.
+            </p>
+          </div>
+
+        </div>
+
+
+        <!-- PROJECT 3 -->
+        <div class="glass rounded-3xl overflow-hidden hover:-translate-y-2 transition duration-300">
+
+          <img
+            src="dot3.png"
+            class="w-full h-72 object-cover"
+          />
+
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold">
+              Cinematic Poster Design
+            </h3>
+
+            <p class="text-gray-400 mt-3 leading-relaxed">
+              DOCUMENTRY THUMBNAIL.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- TOOLS -->
+  <section id="tools" class="py-28 px-6">
+
+    <div class="max-w-6xl mx-auto">
+
+      <h2 class="text-5xl font-bold mb-16 text-center">
+        Tools I Use
+      </h2>
+
+      <div class="grid md:grid-cols-4 gap-6">
+
+        <div class="glass p-8 rounded-3xl text-center text-xl font-semibold hover:scale-105 transition">
+          Photoshop
+        </div>
+
+        <div class="glass p-8 rounded-3xl text-center text-xl font-semibold hover:scale-105 transition">
+          Illustrator
+        </div>
+
+        <div class="glass p-8 rounded-3xl text-center text-xl font-semibold hover:scale-105 transition">
+          CapCut
+        </div>
+
+        <div class="glass p-8 rounded-3xl text-center text-xl font-semibold hover:scale-105 transition">
+          DaVinci Resolve
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-28 px-6">
+
+    <div class="max-w-4xl mx-auto text-center">
+
+      <h2 class="text-5xl font-bold">
+        Let’s Work Together
+      </h2>
+
+      <p class="text-gray-400 mt-6 text-lg">
+        Available for freelance projects, branding, thumbnails, and visuals.
+      </p>
+
+      <div class="flex justify-center gap-6 mt-10 flex-wrap">
+
+        <!-- WHATSAPP -->
+        <a
+          href="https://wa.me/9779822198507"
+          target="_blank"
+          class="px-8 py-4 bg-green-500 text-white rounded-full font-semibold hover:scale-105 transition duration-300"
+        >
+          WhatsApp
+        </a>
+
+        <!-- INSTAGRAM -->
+        <a
+          href="https://instagram.com/rojxshh"
+          target="_blank"
+          class="px-8 py-4 bg-pink-500 text-white rounded-full font-semibold hover:scale-105 transition duration-300"
+        >
+          Instagram
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 py-8 text-center text-gray-500 text-sm">
+    © 2026 ROJXSHH — All Rights Reserved.
+  </footer>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROJXSHH Portfolio</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar glass">
+    <nav class="nav-container">
+
+      <h1 class="logo">ROJXSHH</h1>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#visuals">Visuals</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+
+  <!-- HOME -->
+  <section id="home" class="hero-section">
+
+    <div class="hero-content">
+
+      <p class="hero-tag">
+        Creative Designer & Visual Editor
+      </p>
+
+      <h1 class="hero-title gradient-text">
+        Creating Bold <br>
+        Visual Experiences
+      </h1>
+
+      <p class="hero-description">
+        Cinematic posters, thumbnails, fashion creatives, and aesthetic visual designs.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- VISUALS -->
+  <section id="visuals" class="section">
+
+    <div class="section-header">
+      <h2>Featured Visuals</h2>
+      <p>Add your visuals here</p>
+    </div>
+
+
+    <!-- 1:1 VISUALS -->
+    <div class="visual-grid square-grid">
+
+      <div class="visual-card square-card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3" alt="visual">
+      </div>
+
+      <div class="visual-card square-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="visual">
+      </div>
+
+      <div class="visual-card square-card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="visual">
+      </div>
+
+    </div>
+
+
+    <!-- 16:9 VISUALS -->
+    <div class="visual-grid widescreen-grid">
+
+      <div class="visual-card widescreen-card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="visual">
+      </div>
+
+      <div class="visual-card widescreen-card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="visual">
+      </div>
+
+      <div class="visual-card widescreen-card">
+        <img src="https://images.unsplash.com/photo-1496171367470-9ed9a91ea931" alt="visual">
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- TOOLS -->
+  <section id="tools" class="section">
+
+    <div class="section-header">
+      <h2>Tools I Use</h2>
+      <p>Professional creative tools</p>
+    </div>
+
+    <div class="tools-grid">
+
+      <div class="tool-box glass">Photoshop</div>
+      <div class="tool-box glass">Illustrator</div>
+      <div class="tool-box glass">CapCut</div>
+      <div class="tool-box glass">DaVinci Resolve</div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+
+    <div class="section-header">
+      <h2>Contact Me</h2>
+      <p>Let’s create something amazing</p>
+    </div>
+
+    <div class="contact-buttons">
+
+      <a href="https://wa.me/9779822198507" target="_blank" class="whatsapp-btn">
+        WhatsApp
+      </a>
+
+      <a href="https://instagram.com/rojxshh" target="_blank" class="instagram-btn">
+        Instagram
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 left-0 w-full z-50 glass">
+    <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+      <h1 class="text-2xl font-bold tracking-widest">
+        ROJXSHH
+      </h1>
+
+      <ul class="flex gap-8 text-sm uppercase tracking-[3px]">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#visuals">Visuals</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <section id="home" class="min-h-screen flex items-center justify-center px-6">
+    <div class="text-center max-w-5xl">
+
+      <p class="uppercase tracking-[8px] text-gray-400 mb-6">
+        Creative Designer & Editor
+      </p>
+
+      <h1 class="text-6xl md:text-8xl font-black leading-tight gradient-text">
+        Creating Bold <br />
+        Visual Experiences
+      </h1>
+
+      <p class="text-gray-400 mt-8 text-lg max-w-2xl mx-auto leading-relaxed">
+        I design eye-catching thumbnails, fashion creatives, cinematic posters.
+      </p>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+````
+
+---
+
